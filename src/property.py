@@ -1,4 +1,4 @@
-MINIMUM_EPC_RATING = "C"
+MINIMUM_EPC_RATING = "D"
 MINIMUM_FAILING_AGE = 1959
 COLD_CONNECTIVITY = "Standalone"
 WARM_MATERIALS = ["Brick Or Block Or Stone", "Contrete"]
@@ -6,8 +6,8 @@ WARM_MATERIALS = ["Brick Or Block Or Stone", "Contrete"]
 class Property():
     def __init__(self, uprn):
         self.uprn = uprn
-        self.epc_rating = ''
-        self.epc_score = ''
+        self.epc_rating = 'No Rating Found'
+        self.epc_score = 'No Score Found'
         self.address = ''
         self.age = 0
         self.connectivity = ''
@@ -16,6 +16,15 @@ class Property():
         self.void = False
         self.long = 0
         self.lat = 0
+        self.building_id = ''
+        self.roof_shape = ""
+        self.roof_pitched_area_m2 = 0
+        self.roof_southeast_area_m2 = 0
+        self.roof_solar_panel_presence = ''
+        self.roof_material = ''
+        self.energy_usage = 'No Usage Found'   
+        self.height_relative_roof_base_m = 0
+        self.green_roof_presence = ''
 
     def calculate_score(self):
         score = 0
